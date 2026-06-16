@@ -1,0 +1,326 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=11 B=5 draw=0  (A winrate 68.8% over 16 games, 27s)
+[1v1] trial 0: val=0.688  best=0.688
+[1v1] A=4 B=12 draw=0  (A winrate 25.0% over 16 games, 43s)
+[1v1] trial 1: val=0.250  best=0.688
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 27s)
+[1v1] trial 2: val=0.812  best=0.812
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 24s)
+[1v1] trial 3: val=0.875  best=0.875
+[1v1] A=4 B=12 draw=0  (A winrate 25.0% over 16 games, 33s)
+[1v1] trial 4: val=0.250  best=0.875
+[1v1] A=11 B=5 draw=0  (A winrate 68.8% over 16 games, 33s)
+[1v1] trial 5: val=0.688  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 26s)
+[1v1] trial 6: val=0.625  best=0.875
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 29s)
+[1v1] trial 7: val=0.750  best=0.875
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 30s)
+[1v1] trial 8: val=0.812  best=0.875
+[1v1] A=9 B=7 draw=0  (A winrate 56.2% over 16 games, 23s)
+[1v1] trial 9: val=0.562  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 26s)
+[1v1] trial 10: val=0.625  best=0.875
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 24s)
+[1v1] trial 11: val=0.875  best=0.875
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 29s)
+[1v1] trial 12: val=0.750  best=0.875
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 13: val=0.875  best=0.875
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 24s)
+[1v1] trial 14: val=0.875  best=0.875
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 24s)
+[1v1] trial 15: val=0.750  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 28s)
+[1v1] trial 16: val=0.625  best=0.875
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 27s)
+[1v1] trial 17: val=0.812  best=0.875
+[1v1] A=9 B=7 draw=0  (A winrate 56.2% over 16 games, 25s)
+[1v1] trial 18: val=0.562  best=0.875
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 32s)
+[1v1] trial 19: val=0.812  best=0.875
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 27s)
+[1v1] trial 20: val=0.812  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 32s)
+[1v1] trial 21: val=0.625  best=0.875
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 31s)
+[1v1] trial 22: val=0.750  best=0.875
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 30s)
+[1v1] trial 23: val=0.812  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 30s)
+[1v1] trial 24: val=0.625  best=0.875
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 23s)
+[1v1] trial 25: val=0.625  best=0.875
+[1v1] A=8 B=8 draw=0  (A winrate 50.0% over 16 games, 31s)
+[1v1] trial 26: val=0.500  best=0.875
+[1v1] A=8 B=8 draw=0  (A winrate 50.0% over 16 games, 26s)
+[1v1] trial 27: val=0.500  best=0.875
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 28s)
+[1v1] trial 28: val=0.750  best=0.875
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 21s)
+[1v1] trial 29: val=0.875  best=0.875
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 28s)
+[1v1] trial 30: val=0.938  best=0.938
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 31: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 29s)
+[1v1] trial 32: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 26s)
+[1v1] trial 33: val=1.000  best=1.000
+[1v1] A=9 B=7 draw=0  (A winrate 56.2% over 16 games, 32s)
+[1v1] trial 34: val=0.562  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 26s)
+[1v1] trial 35: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 26s)
+[1v1] trial 36: val=1.000  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 30s)
+[1v1] trial 37: val=0.625  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 36s)
+[1v1] trial 38: val=0.625  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 26s)
+[1v1] trial 39: val=0.625  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 29s)
+[1v1] trial 40: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 34s)
+[1v1] trial 41: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 32s)
+[1v1] trial 42: val=0.875  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 29s)
+[1v1] trial 43: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 31s)
+[1v1] trial 44: val=0.750  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 45: val=0.875  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 28s)
+[1v1] trial 46: val=0.938  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 32s)
+[1v1] trial 47: val=0.750  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 33s)
+[1v1] trial 48: val=0.938  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 47s)
+[1v1] trial 49: val=0.875  best=1.000
+[1v1] A=8 B=8 draw=0  (A winrate 50.0% over 16 games, 32s)
+[1v1] trial 50: val=0.500  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 30s)
+[1v1] trial 51: val=0.938  best=1.000
+[1v1] A=8 B=8 draw=0  (A winrate 50.0% over 16 games, 27s)
+[1v1] trial 52: val=0.500  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 53: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 54: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 31s)
+[1v1] trial 55: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 56: val=1.000  best=1.000
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 36s)
+[1v1] trial 57: val=0.812  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 35s)
+[1v1] trial 58: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 29s)
+[1v1] trial 59: val=1.000  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 28s)
+[1v1] trial 60: val=0.625  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 61: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 62: val=0.875  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 33s)
+[1v1] trial 63: val=0.938  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 30s)
+[1v1] trial 64: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 34s)
+[1v1] trial 65: val=0.875  best=1.000
+[1v1] A=11 B=5 draw=0  (A winrate 68.8% over 16 games, 29s)
+[1v1] trial 66: val=0.688  best=1.000
+[1v1] A=9 B=7 draw=0  (A winrate 56.2% over 16 games, 36s)
+[1v1] trial 67: val=0.562  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 28s)
+[1v1] trial 68: val=0.938  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 28s)
+[1v1] trial 69: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 28s)
+[1v1] trial 70: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 71: val=1.000  best=1.000
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 29s)
+[1v1] trial 72: val=0.812  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 23s)
+[1v1] trial 73: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 74: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 75: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 31s)
+[1v1] trial 76: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 26s)
+[1v1] trial 77: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 78: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 79: val=1.000  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 29s)
+[1v1] trial 80: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 81: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 82: val=1.000  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 33s)
+[1v1] trial 83: val=0.938  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 27s)
+[1v1] trial 84: val=0.750  best=1.000
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 33s)
+[1v1] trial 85: val=0.812  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 25s)
+[1v1] trial 86: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 32s)
+[1v1] trial 87: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 27s)
+[1v1] trial 88: val=0.875  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 28s)
+[1v1] trial 89: val=0.938  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 36s)
+[1v1] trial 90: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 91: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 92: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 93: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 94: val=0.875  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 31s)
+[1v1] trial 95: val=0.750  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 27s)
+[1v1] trial 96: val=0.625  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 27s)
+[1v1] trial 97: val=0.750  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 24s)
+[1v1] trial 98: val=0.875  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 27s)
+[1v1] trial 99: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 23s)
+[1v1] trial 100: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 101: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 102: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 103: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 104: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 105: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 106: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 27s)
+[1v1] trial 107: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 28s)
+[1v1] trial 108: val=0.875  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 28s)
+[1v1] trial 109: val=0.938  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 27s)
+[1v1] trial 110: val=0.875  best=1.000
+[1v1] A=5 B=11 draw=0  (A winrate 31.2% over 16 games, 31s)
+[1v1] trial 111: val=0.312  best=1.000
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 31s)
+[1v1] trial 112: val=0.812  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 113: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 32s)
+[1v1] trial 114: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 115: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 31s)
+[1v1] trial 116: val=0.875  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 32s)
+[1v1] trial 117: val=0.625  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 26s)
+[1v1] trial 118: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 29s)
+[1v1] trial 119: val=0.875  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 31s)
+[1v1] trial 120: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 35s)
+[1v1] trial 121: val=1.000  best=1.000
+[1v1] A=9 B=7 draw=0  (A winrate 56.2% over 16 games, 29s)
+[1v1] trial 122: val=0.562  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 33s)
+[1v1] trial 123: val=0.750  best=1.000
+[1v1] A=11 B=5 draw=0  (A winrate 68.8% over 16 games, 26s)
+[1v1] trial 124: val=0.688  best=1.000
+[1v1] A=11 B=5 draw=0  (A winrate 68.8% over 16 games, 33s)
+[1v1] trial 125: val=0.688  best=1.000
+[1v1] A=6 B=10 draw=0  (A winrate 37.5% over 16 games, 39s)
+[1v1] trial 126: val=0.375  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 24s)
+[1v1] trial 127: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 32s)
+[1v1] trial 128: val=1.000  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 30s)
+[1v1] trial 129: val=0.750  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 34s)
+[1v1] trial 130: val=0.625  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 30s)
+[1v1] trial 131: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 29s)
+[1v1] trial 132: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 31s)
+[1v1] trial 133: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 31s)
+[1v1] trial 134: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 32s)
+[1v1] trial 135: val=0.875  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 32s)
+[1v1] trial 136: val=0.750  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 32s)
+[1v1] trial 137: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 29s)
+[1v1] trial 138: val=1.000  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 26s)
+[1v1] trial 139: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 38s)
+[1v1] trial 140: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 30s)
+[1v1] trial 141: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 29s)
+[1v1] trial 142: val=1.000  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 30s)
+[1v1] trial 143: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 34s)
+[1v1] trial 144: val=0.875  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 34s)
+[1v1] trial 145: val=0.938  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 25s)
+[1v1] trial 146: val=0.875  best=1.000
+[1v1] A=13 B=3 draw=0  (A winrate 81.2% over 16 games, 24s)
+[1v1] trial 147: val=0.812  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 29s)
+[1v1] trial 148: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 30s)
+[1v1] trial 149: val=0.750  best=1.000
+[1v1] A=8 B=8 draw=0  (A winrate 50.0% over 16 games, 35s)
+[1v1] trial 150: val=0.500  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 28s)
+[1v1] trial 151: val=0.750  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 27s)
+[1v1] trial 152: val=0.750  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 25s)
+[1v1] trial 153: val=1.000  best=1.000
+[1v1] A=10 B=6 draw=0  (A winrate 62.5% over 16 games, 27s)
+[1v1] trial 154: val=0.625  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 35s)
+[1v1] trial 155: val=1.000  best=1.000
+[1v1] A=14 B=2 draw=0  (A winrate 87.5% over 16 games, 30s)
+[1v1] trial 156: val=0.875  best=1.000
+[1v1] A=16 B=0 draw=0  (A winrate 100.0% over 16 games, 28s)
+[1v1] trial 157: val=1.000  best=1.000
+[1v1] A=12 B=4 draw=0  (A winrate 75.0% over 16 games, 33s)
+[1v1] trial 158: val=0.750  best=1.000
+[1v1] A=15 B=1 draw=0  (A winrate 93.8% over 16 games, 25s)
+[1v1] trial 159: val=0.938  best=1.000
+
+[1v1] FINAL best winrate=1.000
+best params: {'min_ships_to_launch': 8, 'max_sources_per_lane': 15, 'max_offensive_targets': 20, 'max_defensive_targets': 5, 'max_launch_eta': 11, 'horizon': 25, 'max_waves_per_turn': 11, 'roi_threshold': 1.4428443831749367, 'size_multipliers': 'thirds'}

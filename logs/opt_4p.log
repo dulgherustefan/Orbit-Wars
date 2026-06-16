@@ -1,0 +1,246 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 40s)
+[4p] trial 0: val=0.000  best=0.000
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 51s)
+[4p] trial 1: val=0.200  best=0.200
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 34s)
+[4p] trial 2: val=0.600  best=0.600
+[4p] A=1 B=9 draw=0  (A winrate 10.0% over 10 games, 39s)
+[4p] trial 3: val=0.100  best=0.600
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 36s)
+[4p] trial 4: val=0.200  best=0.600
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 50s)
+[4p] trial 5: val=0.400  best=0.600
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 25s)
+[4p] trial 6: val=0.400  best=0.600
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 46s)
+[4p] trial 7: val=0.000  best=0.600
+[4p] A=8 B=2 draw=0  (A winrate 80.0% over 10 games, 33s)
+[4p] trial 8: val=0.800  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 34s)
+[4p] trial 9: val=0.200  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 35s)
+[4p] trial 10: val=0.000  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 31s)
+[4p] trial 11: val=0.600  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 33s)
+[4p] trial 12: val=0.500  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 40s)
+[4p] trial 13: val=0.500  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 39s)
+[4p] trial 14: val=0.000  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 40s)
+[4p] trial 15: val=0.300  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 42s)
+[4p] trial 16: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 32s)
+[4p] trial 17: val=0.200  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 38s)
+[4p] trial 18: val=0.000  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 38s)
+[4p] trial 19: val=0.600  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 37s)
+[4p] trial 20: val=0.000  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 31s)
+[4p] trial 21: val=0.400  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 40s)
+[4p] trial 22: val=0.400  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 35s)
+[4p] trial 23: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 44s)
+[4p] trial 24: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 28s)
+[4p] trial 25: val=0.600  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 38s)
+[4p] trial 26: val=0.300  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 39s)
+[4p] trial 27: val=0.000  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 27s)
+[4p] trial 28: val=0.300  best=0.800
+[4p] A=1 B=9 draw=0  (A winrate 10.0% over 10 games, 49s)
+[4p] trial 29: val=0.100  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 37s)
+[4p] trial 30: val=0.300  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 32s)
+[4p] trial 31: val=0.600  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 29s)
+[4p] trial 32: val=0.000  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 36s)
+[4p] trial 33: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 28s)
+[4p] trial 34: val=0.600  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 32s)
+[4p] trial 35: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 44s)
+[4p] trial 36: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 42s)
+[4p] trial 37: val=0.000  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 41s)
+[4p] trial 38: val=0.200  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 47s)
+[4p] trial 39: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 35s)
+[4p] trial 40: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 35s)
+[4p] trial 41: val=0.600  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 34s)
+[4p] trial 42: val=0.500  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 31s)
+[4p] trial 43: val=0.400  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 30s)
+[4p] trial 44: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 40s)
+[4p] trial 45: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 45s)
+[4p] trial 46: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 33s)
+[4p] trial 47: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 37s)
+[4p] trial 48: val=0.400  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 40s)
+[4p] trial 49: val=0.000  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 42s)
+[4p] trial 50: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 31s)
+[4p] trial 51: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 36s)
+[4p] trial 52: val=0.200  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 36s)
+[4p] trial 53: val=0.500  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 29s)
+[4p] trial 54: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 31s)
+[4p] trial 55: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 34s)
+[4p] trial 56: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 28s)
+[4p] trial 57: val=0.600  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 44s)
+[4p] trial 58: val=0.300  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 27s)
+[4p] trial 59: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 33s)
+[4p] trial 60: val=0.400  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 31s)
+[4p] trial 61: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 29s)
+[4p] trial 62: val=0.200  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 36s)
+[4p] trial 63: val=0.000  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 28s)
+[4p] trial 64: val=0.400  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 32s)
+[4p] trial 65: val=0.300  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 31s)
+[4p] trial 66: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 32s)
+[4p] trial 67: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 42s)
+[4p] trial 68: val=0.000  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 33s)
+[4p] trial 69: val=0.400  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 33s)
+[4p] trial 70: val=0.300  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 28s)
+[4p] trial 71: val=0.500  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 37s)
+[4p] trial 72: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 27s)
+[4p] trial 73: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 25s)
+[4p] trial 74: val=0.400  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 42s)
+[4p] trial 75: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 31s)
+[4p] trial 76: val=0.000  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 34s)
+[4p] trial 77: val=0.000  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 35s)
+[4p] trial 78: val=0.400  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 35s)
+[4p] trial 79: val=0.500  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 34s)
+[4p] trial 80: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 35s)
+[4p] trial 81: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 32s)
+[4p] trial 82: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 31s)
+[4p] trial 83: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 36s)
+[4p] trial 84: val=0.200  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 33s)
+[4p] trial 85: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 29s)
+[4p] trial 86: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 29s)
+[4p] trial 87: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 45s)
+[4p] trial 88: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 26s)
+[4p] trial 89: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 30s)
+[4p] trial 90: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 28s)
+[4p] trial 91: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 24s)
+[4p] trial 92: val=0.400  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 34s)
+[4p] trial 93: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 37s)
+[4p] trial 94: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 36s)
+[4p] trial 95: val=0.600  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 37s)
+[4p] trial 96: val=0.200  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 39s)
+[4p] trial 97: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 38s)
+[4p] trial 98: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 26s)
+[4p] trial 99: val=0.600  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 30s)
+[4p] trial 100: val=0.600  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 34s)
+[4p] trial 101: val=0.500  best=0.800
+[4p] A=0 B=10 draw=0  (A winrate 0.0% over 10 games, 45s)
+[4p] trial 102: val=0.000  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 36s)
+[4p] trial 103: val=0.600  best=0.800
+[4p] A=7 B=3 draw=0  (A winrate 70.0% over 10 games, 33s)
+[4p] trial 104: val=0.700  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 38s)
+[4p] trial 105: val=0.500  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 33s)
+[4p] trial 106: val=0.600  best=0.800
+[4p] A=3 B=7 draw=0  (A winrate 30.0% over 10 games, 43s)
+[4p] trial 107: val=0.300  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 44s)
+[4p] trial 108: val=0.200  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 34s)
+[4p] trial 109: val=0.200  best=0.800
+[4p] A=1 B=9 draw=0  (A winrate 10.0% over 10 games, 50s)
+[4p] trial 110: val=0.100  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 32s)
+[4p] trial 111: val=0.400  best=0.800
+[4p] A=5 B=5 draw=0  (A winrate 50.0% over 10 games, 33s)
+[4p] trial 112: val=0.500  best=0.800
+[4p] A=7 B=3 draw=0  (A winrate 70.0% over 10 games, 32s)
+[4p] trial 113: val=0.700  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 45s)
+[4p] trial 114: val=0.200  best=0.800
+[4p] A=6 B=4 draw=0  (A winrate 60.0% over 10 games, 32s)
+[4p] trial 115: val=0.600  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 41s)
+[4p] trial 116: val=0.400  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 39s)
+[4p] trial 117: val=0.200  best=0.800
+[4p] A=2 B=8 draw=0  (A winrate 20.0% over 10 games, 37s)
+[4p] trial 118: val=0.200  best=0.800
+[4p] A=4 B=6 draw=0  (A winrate 40.0% over 10 games, 29s)
+[4p] trial 119: val=0.400  best=0.800
+
+[4p] FINAL best winrate=0.800
+best params: {'min_ships_to_launch': 11, 'max_sources_per_lane': 20, 'max_offensive_targets': 13, 'max_defensive_targets': 6, 'max_launch_eta': 9, 'horizon': 27, 'max_waves_per_turn': 9, 'roi_threshold': 1.0915956810035583, 'size_multipliers': 'thirds'}

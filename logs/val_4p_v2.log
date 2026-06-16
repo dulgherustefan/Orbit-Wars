@@ -1,0 +1,21 @@
+
+=== Re-validating top 3 4p configs on FRESH seeds 7000..7019 (40 games each) ===
+
+--- #1 (search val 0.861) ---
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[4p] A=24 B=16 draw=0  (A winrate 60.0% over 40 games, 153s)
+   FRESH winrate vs v47: 60.0%
+
+--- #2 (search val 0.749) ---
+[4p] A=18 B=22 draw=0  (A winrate 45.0% over 40 games, 145s)
+   FRESH winrate vs v47: 45.0%
+
+--- #3 (search val 0.749) ---
+[4p] A=18 B=22 draw=0  (A winrate 45.0% over 40 games, 142s)
+   FRESH winrate vs v47: 45.0%
+
+=== BEST on fresh seeds (4p) ===
+winrate 60.0%  (was search-rank #1)
+params: {'min_ships_to_launch': 9, 'max_sources_per_lane': 9, 'max_offensive_targets': 9, 'max_defensive_targets': 3, 'max_launch_eta': 7, 'horizon': 17, 'max_waves_per_turn': 8, 'roi_threshold': 1.692062144023464, 'size_multipliers': 'thirds'}

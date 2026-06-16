@@ -1,0 +1,10 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+=== TIMING (new 1v1 config, full 500-turn game) ===
+per-turn: max=8ms  p95=8ms  mean=6.0ms  (Kaggle limit 1000ms)
+
+=== ROBUSTNESS (new 1v1 config as A) ===
+  vs sniper  : 100%  (24-0-0 over 24)
+  vs random  : 100%  (24-0-0 over 24)
+  vs HF-bot  : 100%  (24-0-0 over 24)
