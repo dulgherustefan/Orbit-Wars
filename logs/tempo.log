@@ -1,0 +1,8 @@
+[06-18 00:56:57] === SUSTAINED-TEMPO fix (winrate + peak + launches/turn), blk-22/23k ===
+[06-18 00:56:57]     [target: top-10 lpt~2.6, peak~23; our wins lpt1.8/peak26; losses lpt0.9/peak9]
+[06-18 01:03:59]   MID25(ref)     : base=62% expand=55% HOLD=51% | vsEXPAND peak=12.6 lpt=1.1
+[06-18 01:10:17]   T1(roi1.12)    : base=59% expand=49% HOLD=50% | vsEXPAND peak=12.0 lpt=1.1
+[06-18 01:16:36]   T2(roi1.10,w8) : base=60% expand=48% HOLD=49% | vsEXPAND peak=12.6 lpt=1.2
+[06-18 01:23:10]   T3(roi1.08,w8) : base=57% expand=50% HOLD=50% | vsEXPAND peak=13.4 lpt=1.1
+[06-18 01:27:35]   MOP(mopup)     : base=0% expand=0% HOLD=0% | vsEXPAND peak=9.2 lpt=1.4
+[06-18 01:27:35] === SUSTAINED-TEMPO DONE ===

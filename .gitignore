@@ -1,0 +1,49 @@
+# --- bulk self-play data (7GB of raw replays/caches, all derived) ---
+# keep only the optuna tuning DBs + small manifests as proof of the search;
+# raw replay JSON dumps and training caches are not worth versioning.
+data/replays_*/
+data/last1v1/
+data/ladder_*/
+data/pv2*/
+data/ap_*/
+data/*_losses/
+data/last_losses/
+data/*.sqlite
+data/*.npz
+data/.DS_Store
+
+# --- local tooling config (not part of the solution) ---
+.claude/
+
+# --- kept private: tuned winning bots, packaged submissions, trained policies ---
+# the engine (work/) and tooling are public; the tuned configs that won are not.
+submissions/
+sol/
+HANDOFF.md
+*.tar.gz
+*.pt
+bots/*
+!bots/v47_baseline/
+!bots/v48_dev/
+!bots/cand_conc/
+!bots/cand_conc_strong/
+!bots/cand_hold/
+!bots/_verify_pkg/
+!bots/_vp_cand_conc/
+!bots/_vp_cand_conc_strong/
+
+# --- third-party reference kernels (not my code, and one 58MB file) ---
+refs/
+
+# --- build + python junk ---
+build/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log.tmp
+
+# --- editor / os ---
+.idea/
+.vscode/
+*.swp

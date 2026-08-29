@@ -1,0 +1,29 @@
+[06-17 11:38:13] === CROSS-MODE VALIDATION of shipping config (1v1 HOLDcombo + 4p CONFIG_4P) ===
+[06-17 11:38:13]   --- blk-27k (4p: 2x CONFIG_4P vs 2x opponent) ---
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[4p] A=35 B=45 draw=0  (A winrate 43.8% over 80 games, 240s)
+[06-17 11:42:13]   [blk-27k] 4p  CONFIG_4P vs base       : 43.8%  (35-45-0)  [REGRESSION]
+[4p] A=32 B=48 draw=0  (A winrate 40.0% over 80 games, 245s)
+[06-17 11:46:18]   [blk-27k] 4p  CONFIG_4P vs expand     : 40.0%  (32-48-0)  [REGRESSION]
+[4p] A=35 B=45 draw=0  (A winrate 43.8% over 80 games, 238s)
+[06-17 11:50:16]   [blk-27k] 4p  CONFIG_4P vs aggressive : 43.8%  (35-45-0)  [REGRESSION]
+[4p] A=43 B=37 draw=0  (A winrate 53.8% over 80 games, 254s)
+[06-17 11:54:30]   [blk-27k] 4p  CONFIG_4P vs concentrate: 53.8%  (43-37-0)  [OK]
+[06-17 11:54:30]   --- blk-28k (4p: 2x CONFIG_4P vs 2x opponent) ---
+[4p] A=40 B=40 draw=0  (A winrate 50.0% over 80 games, 227s)
+[06-17 11:58:16]   [blk-28k] 4p  CONFIG_4P vs base       : 50.0%  (40-40-0)  [OK]
+[4p] A=42 B=38 draw=0  (A winrate 52.5% over 80 games, 255s)
+[06-17 12:02:31]   [blk-28k] 4p  CONFIG_4P vs expand     : 52.5%  (42-38-0)  [OK]
+[4p] A=40 B=40 draw=0  (A winrate 50.0% over 80 games, 227s)
+[06-17 12:06:18]   [blk-28k] 4p  CONFIG_4P vs aggressive : 50.0%  (40-40-0)  [OK]
+[4p] A=28 B=52 draw=0  (A winrate 35.0% over 80 games, 239s)
+[06-17 12:10:17]   [blk-28k] 4p  CONFIG_4P vs concentrate: 35.0%  (28-52-0)  [REGRESSION]
+[06-17 12:10:17]   --- 1v1 sanity (HOLDcombo) ---
+[1v1] A=65 B=35 draw=0  (A winrate 65.0% over 100 games, 190s)
+[06-17 12:13:27]   [blk-29k] 1v1 HOLDcombo vs base       : 65.0%  (65-35-0)
+[1v1] A=61 B=39 draw=0  (A winrate 61.0% over 100 games, 206s)
+[06-17 12:16:53]   [blk-29k] 1v1 HOLDcombo vs expand     : 61.0%  (61-39-0)
+[06-17 12:16:53] === CROSS-MODE VALIDATION DONE ===
+DONE

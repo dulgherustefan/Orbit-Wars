@@ -1,0 +1,4 @@
+PV2FIX confirm B: field=[mid25,holdcombo,intruder]
+     cand   n  win% meanRank  elim%
+  pv2base  40    32     1.85     62
+   pv2fix  40    38     1.68     58

@@ -1,0 +1,8 @@
+[06-17 16:52:40] === 4p horizon settle: h13 vs h15 (paired, vs base+expand+concentrate) ===
+[06-17 16:54:19]   COMBO_h15 vs base       : 57.0%  (114-86-0)  [99s]
+[06-17 16:56:00]   COMBO_h13 vs base       : 46.5%  (93-107-0)  [101s]
+[06-17 16:57:49]   COMBO_h15 vs expand     : 60.0%  (120-80-0)  [109s]
+[06-17 16:59:36]   COMBO_h13 vs expand     : 47.5%  (95-105-0)  [107s]
+[06-17 17:01:24]   COMBO_h15 vs concentrate: 52.0%  (104-96-0)  [108s]
+[06-17 17:03:17]   COMBO_h13 vs concentrate: 43.0%  (86-114-0)  [113s]
+[06-17 17:03:17] === 4p horizon settle DONE ===

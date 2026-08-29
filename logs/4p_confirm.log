@@ -1,0 +1,7 @@
+[06-17 15:35:03] === 4p CONFIRM: COMBO/deft6 head-to-head vs CONFIG_4P + vs base, 2 fresh blocks ===
+[06-17 15:46:58]   [blk-32k] COMBO      : vs CONFIG_4P(h2h)=59.0% (59-41-0)  vs base=56.0% (56-44-0)
+[06-17 16:05:26]   [blk-32k] deft6-only : vs CONFIG_4P(h2h)=35.0% (35-33-32)  vs base=43.0% (43-57-0)
+[06-17 16:16:25]   [blk-33k] COMBO      : vs CONFIG_4P(h2h)=55.0% (55-41-4)  vs base=52.0% (52-48-0)
+[06-17 16:37:08]   [blk-33k] deft6-only : vs CONFIG_4P(h2h)=22.0% (22-30-48)  vs base=46.0% (46-54-0)
+[06-17 16:37:08]   (accept the change only if it beats CONFIG_4P h2h >53% on BOTH blocks AND vs base >50%)
+[06-17 16:37:08] === 4p CONFIRM DONE ===

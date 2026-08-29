@@ -1,0 +1,6 @@
+[06-17 23:26:15] === MID FINAL pick (FRESH blk-90/91k, 400-game, paired) ===
+[06-17 23:32:18]   HOLD(ctrl)    : base=50%  expand=46%  conc=68%
+[06-17 23:41:13]   MID(b2,d4)    : base=53%  expand=49%  conc=70%  h2h-HOLD=53.5%  avg=57.6%
+[06-17 23:49:37]   MID6(b2,d6)   : base=53%  expand=49%  conc=70%  h2h-HOLD=53.2%  avg=57.6%
+[06-17 23:58:06]   MID25(b2.5,d6): base=58%  expand=53%  conc=68%  h2h-HOLD=54.8%  avg=59.8%
+[06-17 23:58:06] === MID FINAL DONE ===

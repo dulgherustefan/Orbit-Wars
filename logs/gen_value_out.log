@@ -1,0 +1,64 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+  100/1800 games, 11998 rows, 63s
+  200/1800 games, 24228 rows, 113s
+  300/1800 games, 36516 rows, 161s
+  400/1800 games, 48972 rows, 215s
+  500/1800 games, 61288 rows, 258s
+  600/1800 games, 73812 rows, 312s
+  700/1800 games, 85252 rows, 363s
+  800/1800 games, 97688 rows, 418s
+  900/1800 games, 111502 rows, 469s
+  1000/1800 games, 123270 rows, 526s
+  1100/1800 games, 135668 rows, 574s
+  1200/1800 games, 148860 rows, 628s
+  1300/1800 games, 161400 rows, 677s
+  1400/1800 games, 173344 rows, 729s
+  1500/1800 games, 187752 rows, 782s
+  1600/1800 games, 200602 rows, 837s
+  1700/1800 games, 212678 rows, 890s
+  1800/1800 games, 226698 rows, 940s
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+DONE: 226698 rows, 22 features -> data/value_data.npz  (940s)

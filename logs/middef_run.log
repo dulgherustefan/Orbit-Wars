@@ -1,0 +1,7 @@
+[06-17 22:57:54] === MID confirm (FRESH blk-84/85k, 400-game aggregate, paired) ===
+[06-17 23:04:03]   HOLD(ctrl)    : base=53%  expand=48%  concentrate=69%
+[06-17 23:10:28]   MID(b2,d4)    : base=56%  expand=52%  concentrate=71%
+[06-17 23:17:01]   MID6(b2,d6)   : base=55%  expand=52%  concentrate=72%
+[06-17 23:23:19]   MID25(b2.5,d6): base=54%  expand=52%  concentrate=75%
+[06-17 23:25:17]   MID vs HOLD (h2h): 54.5%
+[06-17 23:25:17] === MID confirm DONE ===

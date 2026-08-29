@@ -1,0 +1,5 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[plumbing-fixed] margin=999.0: 67%  (20-10-0)
+[plumbing-fixed] margin= 0.02: 70%  (21-9-0)

@@ -1,0 +1,12 @@
+[06-18 09:10:42] === EXPANSION levers — 2p (winrate vs base/expand + peak vs expand) ===
+[06-18 09:11:07]   MID25(ref) : base=47%  expand=52%  peak@expand=12.2
+[06-18 09:11:35]   RS2        : base=49%  expand=48%  peak@expand=14.4
+[06-18 09:12:01]   CHEAP      : base=48%  expand=48%  peak@expand=15.2
+[06-18 09:14:28]   OPT        : base=48%  expand=44%  peak@expand=13.2
+[06-18 09:19:33]   RSCHEAP    : base=49%  expand=46%  peak@expand=13.4
+[06-18 09:19:33] === EXPANSION levers — 4p (winrate vs base/expand + peak) ===
+[06-18 09:26:40]   COMBO(ref) : base=62%  expand=60%  peak@expand=10.6
+[06-18 09:34:20]   RS2        : base=60%  expand=59%  peak@expand=10.6
+[06-18 09:41:24]   CHEAP      : base=62%  expand=58%  peak@expand=10.8
+[06-18 09:49:04]   RSCHEAP    : base=62%  expand=61%  peak@expand=10.4
+[06-18 09:49:04] === EXPANSION DONE ===

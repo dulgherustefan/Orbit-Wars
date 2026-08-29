@@ -1,0 +1,6 @@
+FINAL 4p validation (12 seeds x4 seats x3 fields = 144 games/cand)
+            cand | A:win/rank/elim | B:win/rank/elim | C:win/rank/elim
+        ns_mid25 | 31/1.75/60 | 29/1.75/65 | 31/1.73/60 | AVG win 31 rank 1.74
+  ns_mid25_4pfix | 19/1.88/75 | 40/1.65/56 | 38/1.62/62 | AVG win 32 rank 1.72
+      ns_pv2base | 38/1.71/54 | 29/1.85/67 | 17/1.92/67 | AVG win 28 rank 1.83
+    ns_pv2_4pfix | 19/1.88/75 | 40/1.65/56 | 38/1.62/62 | AVG win 32 rank 1.72

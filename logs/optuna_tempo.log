@@ -1,0 +1,8 @@
+[06-18 01:27:37] === OPTUNA tempo: 2 trials so far, +120 ===
+[06-18 01:29:43] trial 0: val=0.537 best=0.537 {'tvw': 8.0, 'deft': 6, 'beta': 2.5, 'roi': 1.2, 'offt': 12, 'waves': 6, 'minship': 4.0, 'src': 7, 'mopup': False}
+[06-18 01:39:05] trial 5: val=0.597 best=0.613 {'tvw': 8.0, 'deft': 6, 'beta': 2.5, 'roi': 1.1, 'offt': 16, 'waves': 8, 'minship': 3.0, 'src': 10, 'mopup': False}
+[06-18 01:47:11] trial 10: val=0.000 best=0.613 {'tvw': 8.0, 'deft': 6, 'beta': 2.5, 'roi': 1.1, 'offt': 16, 'waves': 8, 'minship': 3.0, 'src': 10, 'mopup': False}
+[06-18 01:56:02] trial 15: val=0.591 best=0.634 {'tvw': 9.802034238557123, 'deft': 7, 'beta': 3.4341254520848357, 'roi': 1.2109975498074095, 'offt': 14, 'waves': 8, 'minship': 2.076772793237334, 'src': 8, 'mopup': False}
+[06-18 02:05:04] trial 20: val=0.522 best=0.634 {'tvw': 9.802034238557123, 'deft': 7, 'beta': 3.4341254520848357, 'roi': 1.2109975498074095, 'offt': 14, 'waves': 8, 'minship': 2.076772793237334, 'src': 8, 'mopup': False}
+[06-18 02:14:35] trial 25: val=0.588 best=0.634 {'tvw': 9.802034238557123, 'deft': 7, 'beta': 3.4341254520848357, 'roi': 1.2109975498074095, 'offt': 14, 'waves': 8, 'minship': 2.076772793237334, 'src': 8, 'mopup': False}
+[06-18 02:23:08] trial 30: val=0.613 best=0.634 {'tvw': 9.802034238557123, 'deft': 7, 'beta': 3.4341254520848357, 'roi': 1.2109975498074095, 'offt': 14, 'waves': 8, 'minship': 2.076772793237334, 'src': 8, 'mopup': False}

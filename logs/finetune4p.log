@@ -1,0 +1,14 @@
+--- field A ---
+            cand   n  win%  rank  elim%
+  ns_mid25_4pfix  40    40  1.62     60
+           ns_T1  40    40  1.62     60
+           ns_T2  40    35  1.68     65
+           ns_T3  40    35  1.68     65
+           ns_T4  40    35  1.68     65
+--- field B ---
+            cand   n  win%  rank  elim%
+  ns_mid25_4pfix  40    38  1.68     58
+           ns_T1  40    38  1.68     58
+           ns_T2  40    38  1.65     58
+           ns_T3  40    40  1.65     58
+           ns_T4  40    38  1.65     58

@@ -1,0 +1,7 @@
+[06-17 22:22:00] === LESSDEF validation (400-game aggregate, 2 blocks, paired, vs diverse pool) ===
+[06-17 22:30:21]   HOLD(ctrl) : base=56%  expand=53%  concentrate=76%  SPREADER=50%
+[06-17 22:38:42]   LESSDEF    : base=48%  expand=45%  concentrate=70%  SPREADER=60%
+[06-17 22:48:23]   SPREADY    : base=45%  expand=45%  concentrate=64%  SPREADER=49%
+[06-17 22:56:51]   MID        : base=59%  expand=56%  concentrate=72%  SPREADER=58%
+[06-17 22:56:51]   (champion = beats HOLD(ctrl) on aggregate vs most of pool, esp. expand)
+[06-17 22:56:51] === LESSDEF validation DONE ===

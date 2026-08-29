@@ -1,0 +1,23 @@
+[06-17 15:50:54] === ENDGAME AGGRESSION (vs HOLD h2h + vs base, 2 blocks, 100 games/cell) ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=49 B=47 draw=4  (A winrate 49.0% over 100 games, 315s)
+[1v1] A=50 B=50 draw=0  (A winrate 50.0% over 100 games, 215s)
+[1v1] A=41 B=59 draw=0  (A winrate 41.0% over 100 games, 216s)
+[06-17 16:03:20]   [blk-36k] EG_aggr(333,+3,roi1.1): vsHOLD(h2h)=49%(49-47)  vsbase=50%(50-50)  vsexpand=41%(41-59)
+[1v1] A=46 B=46 draw=8  (A winrate 46.0% over 100 games, 313s)
+[1v1] A=50 B=50 draw=0  (A winrate 50.0% over 100 games, 211s)
+[1v1] A=41 B=59 draw=0  (A winrate 41.0% over 100 games, 210s)
+[06-17 16:15:34]   [blk-36k] EG_mod(350,+2,roi1.15): vsHOLD(h2h)=46%(46-46)  vsbase=50%(50-50)  vsexpand=41%(41-59)
+[1v1] A=44 B=46 draw=10  (A winrate 44.0% over 100 games, 275s)
+[1v1] A=51 B=47 draw=2  (A winrate 51.0% over 100 games, 226s)
+[1v1] A=43 B=55 draw=2  (A winrate 43.0% over 100 games, 240s)
+[06-17 16:27:55]   [blk-37k] EG_aggr(333,+3,roi1.1): vsHOLD(h2h)=44%(44-46)  vsbase=51%(51-47)  vsexpand=43%(43-55)
+[1v1] A=43 B=43 draw=14  (A winrate 43.0% over 100 games, 277s)
+[1v1] A=50 B=48 draw=2  (A winrate 50.0% over 100 games, 207s)
+[1v1] A=43 B=55 draw=2  (A winrate 43.0% over 100 games, 381s)
+[06-17 16:42:19]   [blk-37k] EG_mod(350,+2,roi1.15): vsHOLD(h2h)=43%(43-43)  vsbase=50%(50-48)  vsexpand=43%(43-55)
+[06-17 16:42:19]   (accept only if vsHOLD >53% AND vsbase/expand no regress, on BOTH blocks)
+[06-17 16:42:19] === ENDGAME AGGRESSION DONE ===
+DONE

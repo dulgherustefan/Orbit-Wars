@@ -1,0 +1,8 @@
+--- field A ---
+            cand   n  win%  rank  elim%
+    ns_pv2_4pfix  40    38  1.65     62
+     ns_pv2_ffaS  40    32  1.70     68
+--- field B ---
+            cand   n  win%  rank  elim%
+    ns_pv2_4pfix  40    38  1.68     58
+     ns_pv2_ffaS  40    35  1.68     62

@@ -1,0 +1,14 @@
+          bot    ELO | 4p_meanRank 4p_win%
+    pv2_4pfix   1214 |        1.71      29
+   prodv2_tvw   1190 |        1.83      17
+        mid25   1136 |        1.83      25
+     holdgate   1133 |        1.83      25
+        spray   1130 |        1.79      21
+     pv2_best   1118 |        1.71      29
+       aggro2   1116 |        1.83      25
+    rightsize   1092 |        1.83      25
+          v48   1005 |        1.83      17
+    cand_hold    988 |        1.79      21
+
+Spearman(4p meanRank vs ELO) = -0.28  (lower rank=better, negated)
+Spearman(4p win%   vs ELO) = +0.08

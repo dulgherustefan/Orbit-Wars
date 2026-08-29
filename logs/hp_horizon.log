@@ -1,0 +1,15 @@
+[06-17 02:37:03] === ROUND 2: HORIZON depth (HOLDcombo), 100 games vs base ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=47 B=53 draw=0  (A winrate 47.0% over 100 games, 186s)
+[06-17 02:40:09]   HOLD h18   vs base: 47.0%  (47-53-0)  [186s]
+[1v1] A=11 B=89 draw=0  (A winrate 11.0% over 100 games, 148s)
+[06-17 02:42:37]   HOLD h30   vs base: 11.0%  (11-89-0)  [148s]
+[1v1] A=4 B=96 draw=0  (A winrate 4.0% over 100 games, 147s)
+[06-17 02:45:05]   HOLD h45   vs base: 4.0%  (4-96-0)  [147s]
+[1v1] A=2 B=98 draw=0  (A winrate 2.0% over 100 games, 148s)
+[06-17 02:47:32]   HOLD h60   vs base: 2.0%  (2-98-0)  [148s]
+[06-17 02:47:32]   --> best horizon: HOLD h18 (47.0% vs base; HOLDcombo h18 is the ref)
+[06-17 02:47:32] === ROUND 2 DONE ===
+DONE

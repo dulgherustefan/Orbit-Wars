@@ -1,0 +1,130 @@
+[06-17 01:19:52] === OPTUNA v2 start: 2 trials so far, running 2 more ===
+[06-17 01:21:20] trial 0: val=0.688 best=0.688 bestparams={'tvw': 8.0, 'def_t': 8, 'beta': 3.0, 'roi': 1.25, 'minL': 4, 'off_t': 12, 'src': 12, 'waves': 6, 'horizon': 18, 'eta_scale': 12.0}
+[06-17 01:22:56] === OPTUNA v2 done: best avg-winrate=0.688 params={'tvw': 8.0, 'def_t': 8, 'beta': 3.0, 'roi': 1.25, 'minL': 4, 'off_t': 12, 'src': 12, 'waves': 6, 'horizon': 18, 'eta_scale': 12.0} ===
+[06-17 01:22:56] HOLDOUT best params: {'tvw': 8.0, 'def_t': 8, 'beta': 3.0, 'roi': 1.25, 'minL': 4, 'off_t': 12, 'src': 12, 'waves': 6, 'horizon': 18, 'eta_scale': 12.0}
+[06-17 01:29:52] HOLDOUT best vs BASE = 59.0% | vs HOLDcombo = 50.0%  (100 games each)
+[06-17 01:29:52]   -> ACCEPT only if it CLEARLY beats HOLDcombo (>55%) AND base (>58%) on held-out.
+[06-17 01:30:24] === OPTUNA v2 start: 2 trials so far, running 400 more ===
+[06-17 01:41:03] trial 10: val=0.646 best=0.750 bestparams={'tvw': 19.57236684465528, 'def_t': 9, 'beta': 3.15369840563233, 'roi': 1.3731852117002594, 'minL': 5, 'off_t': 15, 'src': 9, 'waves': 10, 'horizon': 20, 'eta_scale': 11.317295519924189}
+[06-17 01:54:19] trial 20: val=0.458 best=0.938 bestparams={'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+[06-17 02:06:31] trial 30: val=0.562 best=0.938 bestparams={'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+[06-17 02:11:36] HOLDOUT best params: {'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+[06-17 02:17:25] HOLDOUT best vs BASE = 36.0% | vs HOLDcombo = 35.0%  (100 games each)
+[06-17 02:17:25]   -> ACCEPT only if it CLEARLY beats HOLDcombo (>55%) AND base (>58%) on held-out.
+[06-17 02:20:40] trial 40: val=0.542 best=0.938 bestparams={'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+[06-17 02:33:14] trial 50: val=0.521 best=0.938 bestparams={'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+[06-17 02:37:03] === ROUND 2: HORIZON depth (HOLDcombo), 100 games vs base ===
+[06-17 02:40:09]   HOLD h18   vs base: 47.0%  (47-53-0)  [186s]
+[06-17 02:42:37]   HOLD h30   vs base: 11.0%  (11-89-0)  [148s]
+[06-17 02:45:05]   HOLD h45   vs base: 4.0%  (4-96-0)  [147s]
+[06-17 02:47:32]   HOLD h60   vs base: 2.0%  (2-98-0)  [148s]
+[06-17 02:47:32]   --> best horizon: HOLD h18 (47.0% vs base; HOLDcombo h18 is the ref)
+[06-17 02:47:32] === ROUND 2 DONE ===
+[06-17 02:57:19] === ROUND 3: anti-cascade/holding knobs (HOLDcombo), 100 games vs base ===
+[06-17 03:00:08]   HOLD ref   vs base: 55.0%  (55-45-0)  [170s]
+[06-17 03:02:59]   HOLD+oppr.3 vs base: 55.0%  (55-45-0)  [170s]
+[06-17 03:05:49]   HOLD+oppr.5 vs base: 55.0%  (55-45-0)  [170s]
+[06-17 03:08:42]   HOLD+hgate.5 vs base: 49.0%  (49-51-0)  [173s]
+[06-17 03:11:38]   HOLD+hgate1 vs base: 56.0%  (56-44-0)  [176s]
+[06-17 03:14:47]   HOLD+rightsize vs base: 50.0%  (50-50-0)  [190s]
+[06-17 03:14:47]   --> best: HOLD+hgate1 (56.0% vs base; 'HOLD ref' is HOLDcombo)
+[06-17 03:14:47] === ROUND 3 DONE ===
+[06-17 08:59:12] === FINAL VALIDATION: HOLDcombo definitive strength ===
+[06-17 09:04:48] HOLDcombo vs base: 51.5%  (103-93-4) over 200 fresh games
+[06-17 09:07:12] HOLDcombo vs 1224(public): 100%  (60-0-0)
+[06-17 09:07:12] === FINAL VALIDATION DONE ===
+[06-17 09:29:30] === CONSOLIDATION (deathball) test: 100 games/cell vs archetype pool ===
+[06-17 09:32:08]   HOLD ref       vs base       : 59.0%  (59-41-0)  [158s]
+[06-17 09:34:55]   HOLD ref       vs expand     : 53.0%  (53-47-0)  [167s]
+[06-17 09:37:31]   HOLD ref       vs aggressive : 59.0%  (59-41-0)  [155s]
+[06-17 09:39:59]   HOLD ref       vs concentrate: 75.0%  (75-25-0)  [148s]
+[06-17 09:39:59]   --> HOLD ref      : base=59%(59-41)  expand=53%(53-47)  aggressive=59%(59-41)  concentrate=75%(75-25)
+[06-17 09:42:37]   HOLD+cons.85   vs base       : 58.0%  (58-42-0)  [158s]
+[06-17 09:45:22]   HOLD+cons.85   vs expand     : 54.0%  (54-46-0)  [165s]
+[06-17 09:48:01]   HOLD+cons.85   vs aggressive : 58.0%  (58-42-0)  [159s]
+[06-17 09:50:38]   HOLD+cons.85   vs concentrate: 78.0%  (78-22-0)  [157s]
+[06-17 09:50:38]   --> HOLD+cons.85  : base=58%(58-42)  expand=54%(54-46)  aggressive=58%(58-42)  concentrate=78%(78-22)
+[06-17 09:53:14]   HOLD+cons1.0   vs base       : 30.0%  (30-70-0)  [156s]
+[06-17 09:55:58]   HOLD+cons1.0   vs expand     : 26.0%  (26-74-0)  [164s]
+[06-17 09:58:34]   HOLD+cons1.0   vs aggressive : 30.0%  (30-70-0)  [156s]
+[06-17 10:01:59]   HOLD+cons1.0   vs concentrate: 53.0%  (53-47-0)  [204s]
+[06-17 10:01:59]   --> HOLD+cons1.0  : base=30%(30-70)  expand=26%(26-74)  aggressive=30%(30-70)  concentrate=53%(53-47)
+[06-17 10:04:30]   HOLD+cons.70   vs base       : 63.0%  (63-37-0)  [152s]
+[06-17 10:07:17]   HOLD+cons.70   vs expand     : 56.0%  (56-44-0)  [167s]
+[06-17 10:09:55]   HOLD+cons.70   vs aggressive : 63.0%  (63-37-0)  [158s]
+[06-17 10:12:32]   HOLD+cons.70   vs concentrate: 73.0%  (73-27-0)  [157s]
+[06-17 10:12:32]   --> HOLD+cons.70  : base=63%(63-37)  expand=56%(56-44)  aggressive=63%(63-37)  concentrate=73%(73-27)
+[06-17 10:12:32] === CONSOLIDATION test DONE ===
+[06-17 10:13:32] === CONSOLIDATION held-out validation (seeds 22000s, 120 games/cell) ===
+[06-17 10:16:40]   HOLD ref      vs base   : 60.8%  (73-47-0)  [189s]
+[06-17 10:20:19]   HOLD ref      vs expand : 50.8%  (61-59-0)  [219s]
+[06-17 10:23:27]   HOLD+cons.60  vs base   : 63.3%  (76-44-0)  [188s]
+[06-17 10:27:03]   HOLD+cons.60  vs expand : 52.5%  (63-57-0)  [216s]
+[06-17 10:30:13]   HOLD+cons.70  vs base   : 63.3%  (76-44-0)  [190s]
+[06-17 10:33:59]   HOLD+cons.70  vs expand : 55.8%  (67-53-0)  [226s]
+[06-17 10:37:13]   HOLD+cons.75  vs base   : 55.8%  (67-53-0)  [193s]
+[06-17 10:40:50]   HOLD+cons.75  vs expand : 50.0%  (60-60-0)  [218s]
+[06-17 10:45:29]   HOLD+cons0.60 vs HOLDcombo (h2h): 46.7%  (56-52-12) -- accept if >53%
+[06-17 10:50:35]   HOLD+cons0.70 vs HOLDcombo (h2h): 45.0%  (54-54-12) -- accept if >53%
+[06-17 10:55:42]   HOLD+cons0.75 vs HOLDcombo (h2h): 40.8%  (49-59-12) -- accept if >53%
+[06-17 10:55:42] === CONSOLIDATION held-out validation DONE ===
+[06-17 10:57:08] === CONSOLIDATION block-3 high-power confirm (seeds 23000s, 200 games/cell) ===
+[06-17 11:03:07]   HOLD ref      vs base       : 65.5%  (131-69-0)  [359s]
+[06-17 11:09:52]   HOLD ref      vs expand     : 59.5%  (119-81-0)  [405s]
+[06-17 11:15:31]   HOLD ref      vs concentrate: 64.0%  (128-72-0)  [339s]
+[06-17 11:21:08]   HOLD+cons.70  vs base       : 65.5%  (131-69-0)  [337s]
+[06-17 11:27:40]   HOLD+cons.70  vs expand     : 57.0%  (114-86-0)  [392s]
+[06-17 11:33:05]   HOLD+cons.70  vs concentrate: 66.0%  (132-68-0)  [326s]
+[06-17 11:36:23]   HOLD+cons.70 vs 1224(public): 100%  (80-0-0)
+[06-17 11:36:23] === CONSOLIDATION block-3 confirm DONE ===
+[06-17 11:38:13] === CROSS-MODE VALIDATION of shipping config (1v1 HOLDcombo + 4p CONFIG_4P) ===
+[06-17 11:38:13]   --- blk-27k (4p: 2x CONFIG_4P vs 2x opponent) ---
+[06-17 11:42:13]   [blk-27k] 4p  CONFIG_4P vs base       : 43.8%  (35-45-0)  [REGRESSION]
+[06-17 11:46:18]   [blk-27k] 4p  CONFIG_4P vs expand     : 40.0%  (32-48-0)  [REGRESSION]
+[06-17 11:50:16]   [blk-27k] 4p  CONFIG_4P vs aggressive : 43.8%  (35-45-0)  [REGRESSION]
+[06-17 11:54:30]   [blk-27k] 4p  CONFIG_4P vs concentrate: 53.8%  (43-37-0)  [OK]
+[06-17 11:54:30]   --- blk-28k (4p: 2x CONFIG_4P vs 2x opponent) ---
+[06-17 11:58:16]   [blk-28k] 4p  CONFIG_4P vs base       : 50.0%  (40-40-0)  [OK]
+[06-17 12:02:31]   [blk-28k] 4p  CONFIG_4P vs expand     : 52.5%  (42-38-0)  [OK]
+[06-17 12:06:18]   [blk-28k] 4p  CONFIG_4P vs aggressive : 50.0%  (40-40-0)  [OK]
+[06-17 12:10:17]   [blk-28k] 4p  CONFIG_4P vs concentrate: 35.0%  (28-52-0)  [REGRESSION]
+[06-17 12:10:17]   --- 1v1 sanity (HOLDcombo) ---
+[06-17 12:13:27]   [blk-29k] 1v1 HOLDcombo vs base       : 65.0%  (65-35-0)
+[06-17 12:16:53]   [blk-29k] 1v1 HOLDcombo vs expand     : 61.0%  (61-39-0)
+[06-17 12:16:53] === CROSS-MODE VALIDATION DONE ===
+[06-17 12:18:37] === 4p CONFIG improvement (vs base-4p + expand-4p, 100 games/cell, blk-30k) ===
+[06-17 12:23:30]   CFG4 ref             vs base   : 48.0%  (48-52-0)  [294s]
+[06-17 12:28:26]   CFG4 ref             vs expand : 45.0%  (45-55-0)  [296s]
+[06-17 12:28:26]   --> CFG4 ref            : base=48%  expand=45%
+[06-17 12:34:11]   HOLD-in-4p           vs base   : 68.0%  (68-30-2)  [345s]
+[06-17 12:40:47]   HOLD-in-4p           vs expand : 70.0%  (70-28-2)  [396s]
+[06-17 12:40:47]   --> HOLD-in-4p          : base=68%  expand=70%
+[06-17 12:45:42]   CFG4+deft6+b3        vs base   : 52.0%  (52-48-0)  [295s]
+[06-17 12:51:00]   CFG4+deft6+b3        vs expand : 48.0%  (48-52-0)  [318s]
+[06-17 12:51:00]   --> CFG4+deft6+b3       : base=52%  expand=48%
+[06-17 12:55:47]   CFG4+deft4+h15       vs base   : 44.0%  (44-56-0)  [287s]
+[06-17 13:01:27]   CFG4+deft4+h15       vs expand : 53.0%  (53-47-0)  [340s]
+[06-17 13:01:27]   --> CFG4+deft4+h15      : base=44%  expand=53%
+[06-17 13:06:19]   CFG4+deft6+h15+b3    vs base   : 56.0%  (56-44-0)  [292s]
+[06-17 13:11:30]   CFG4+deft6+h15+b3    vs expand : 58.0%  (58-42-0)  [312s]
+[06-17 13:11:30]   --> CFG4+deft6+h15+b3   : base=56%  expand=58%
+[06-17 13:11:30] === 4p CONFIG improvement DONE ===
+[06-17 14:42:44] === 4p FIX validation: timing gate + 2nd-block full-pool re-validation ===
+[06-17 14:43:52] === 4p FIX validation: timing gate + 2nd-block full-pool re-validation ===
+[06-17 14:44:02]   TIMING HOLD-in-4p: max=36ms  mean=4ms per turn  (limit 1000ms) OK
+[06-17 14:49:56]   HOLD-in-4p           vs base       : 46.0%  (46-50-4)
+[06-17 14:56:41]   HOLD-in-4p           vs expand     : 46.0%  (46-50-4)
+[06-17 15:03:06]   HOLD-in-4p           vs aggressive : 46.0%  (46-50-4)
+[06-17 15:10:48]   HOLD-in-4p           vs concentrate: 51.0%  (51-49-0)
+[06-17 15:10:48]   --> HOLD-in-4p          : base=46%  expand=46%  aggressive=46%  concentrate=51%
+[06-17 15:16:22]   COMBO(deft6+h15+b3)  vs base       : 58.0%  (58-40-2)
+[06-17 15:22:27]   COMBO(deft6+h15+b3)  vs expand     : 53.0%  (53-45-2)
+[06-17 15:28:00]   COMBO(deft6+h15+b3)  vs aggressive : 58.0%  (58-40-2)
+[06-17 15:33:55]   COMBO(deft6+h15+b3)  vs concentrate: 57.0%  (57-43-0)
+[06-17 15:33:55]   --> COMBO(deft6+h15+b3) : base=58%  expand=53%  aggressive=58%  concentrate=57%
+[06-17 15:33:55] === 4p FIX validation DONE ===
+[06-17 17:23:36] === OPTUNA 4p start: 100 trials so far, running 120 more ===
+[06-17 17:26:19] 4p trial 100: val=0.590 best=0.861 {'min_ships_to_launch': 9, 'max_sources_per_lane': 9, 'max_offensive_targets': 9, 'max_defensive_targets': 3, 'max_launch_eta': 7, 'horizon': 17, 'max_waves_per_turn': 8, 'roi_threshold': 1.692062144023464, 'size_multipliers': 'thirds'}
+[06-17 17:41:09] 4p trial 105: val=0.543 best=0.861 {'min_ships_to_launch': 9, 'max_sources_per_lane': 9, 'max_offensive_targets': 9, 'max_defensive_targets': 3, 'max_launch_eta': 7, 'horizon': 17, 'max_waves_per_turn': 8, 'roi_threshold': 1.692062144023464, 'size_multipliers': 'thirds'}
+[06-17 17:55:30] 4p trial 110: val=0.547 best=0.861 {'min_ships_to_launch': 9, 'max_sources_per_lane': 9, 'max_offensive_targets': 9, 'max_defensive_targets': 3, 'max_launch_eta': 7, 'horizon': 17, 'max_waves_per_turn': 8, 'roi_threshold': 1.692062144023464, 'size_multipliers': 'thirds'}
+[06-17 18:10:12] 4p trial 115: val=0.610 best=0.861 {'min_ships_to_launch': 9, 'max_sources_per_lane': 9, 'max_offensive_targets': 9, 'max_defensive_targets': 3, 'max_launch_eta': 7, 'horizon': 17, 'max_waves_per_turn': 8, 'roi_threshold': 1.692062144023464, 'size_multipliers': 'thirds'}

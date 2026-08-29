@@ -1,0 +1,42 @@
+[06-17 09:29:30] === CONSOLIDATION (deathball) test: 100 games/cell vs archetype pool ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=59 B=41 draw=0  (A winrate 59.0% over 100 games, 158s)
+[06-17 09:32:08]   HOLD ref       vs base       : 59.0%  (59-41-0)  [158s]
+[1v1] A=53 B=47 draw=0  (A winrate 53.0% over 100 games, 167s)
+[06-17 09:34:55]   HOLD ref       vs expand     : 53.0%  (53-47-0)  [167s]
+[1v1] A=59 B=41 draw=0  (A winrate 59.0% over 100 games, 155s)
+[06-17 09:37:31]   HOLD ref       vs aggressive : 59.0%  (59-41-0)  [155s]
+[1v1] A=75 B=25 draw=0  (A winrate 75.0% over 100 games, 148s)
+[06-17 09:39:59]   HOLD ref       vs concentrate: 75.0%  (75-25-0)  [148s]
+[06-17 09:39:59]   --> HOLD ref      : base=59%(59-41)  expand=53%(53-47)  aggressive=59%(59-41)  concentrate=75%(75-25)
+[1v1] A=58 B=42 draw=0  (A winrate 58.0% over 100 games, 158s)
+[06-17 09:42:37]   HOLD+cons.85   vs base       : 58.0%  (58-42-0)  [158s]
+[1v1] A=54 B=46 draw=0  (A winrate 54.0% over 100 games, 165s)
+[06-17 09:45:22]   HOLD+cons.85   vs expand     : 54.0%  (54-46-0)  [165s]
+[1v1] A=58 B=42 draw=0  (A winrate 58.0% over 100 games, 159s)
+[06-17 09:48:01]   HOLD+cons.85   vs aggressive : 58.0%  (58-42-0)  [159s]
+[1v1] A=78 B=22 draw=0  (A winrate 78.0% over 100 games, 157s)
+[06-17 09:50:38]   HOLD+cons.85   vs concentrate: 78.0%  (78-22-0)  [157s]
+[06-17 09:50:38]   --> HOLD+cons.85  : base=58%(58-42)  expand=54%(54-46)  aggressive=58%(58-42)  concentrate=78%(78-22)
+[1v1] A=30 B=70 draw=0  (A winrate 30.0% over 100 games, 156s)
+[06-17 09:53:14]   HOLD+cons1.0   vs base       : 30.0%  (30-70-0)  [156s]
+[1v1] A=26 B=74 draw=0  (A winrate 26.0% over 100 games, 164s)
+[06-17 09:55:58]   HOLD+cons1.0   vs expand     : 26.0%  (26-74-0)  [164s]
+[1v1] A=30 B=70 draw=0  (A winrate 30.0% over 100 games, 156s)
+[06-17 09:58:34]   HOLD+cons1.0   vs aggressive : 30.0%  (30-70-0)  [156s]
+[1v1] A=53 B=47 draw=0  (A winrate 53.0% over 100 games, 204s)
+[06-17 10:01:59]   HOLD+cons1.0   vs concentrate: 53.0%  (53-47-0)  [204s]
+[06-17 10:01:59]   --> HOLD+cons1.0  : base=30%(30-70)  expand=26%(26-74)  aggressive=30%(30-70)  concentrate=53%(53-47)
+[1v1] A=63 B=37 draw=0  (A winrate 63.0% over 100 games, 152s)
+[06-17 10:04:30]   HOLD+cons.70   vs base       : 63.0%  (63-37-0)  [152s]
+[1v1] A=56 B=44 draw=0  (A winrate 56.0% over 100 games, 167s)
+[06-17 10:07:17]   HOLD+cons.70   vs expand     : 56.0%  (56-44-0)  [167s]
+[1v1] A=63 B=37 draw=0  (A winrate 63.0% over 100 games, 158s)
+[06-17 10:09:55]   HOLD+cons.70   vs aggressive : 63.0%  (63-37-0)  [158s]
+[1v1] A=73 B=27 draw=0  (A winrate 73.0% over 100 games, 157s)
+[06-17 10:12:32]   HOLD+cons.70   vs concentrate: 73.0%  (73-27-0)  [157s]
+[06-17 10:12:32]   --> HOLD+cons.70  : base=63%(63-37)  expand=56%(56-44)  aggressive=63%(63-37)  concentrate=73%(73-27)
+[06-17 10:12:32] === CONSOLIDATION test DONE ===
+DONE

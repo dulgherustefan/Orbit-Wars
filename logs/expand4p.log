@@ -1,0 +1,12 @@
+--- field A ---
+            cand   n  win%  rank  elim%
+    ns_pv2_4pfix  40    38  1.65     62
+           ns_E1  40    40  1.65     58
+           ns_E2  40    40  1.65     58
+           ns_E3  40     0  2.10    100
+--- field B ---
+            cand   n  win%  rank  elim%
+    ns_pv2_4pfix  40    38  1.68     58
+           ns_E1  40    30  1.75     68
+           ns_E2  40    30  1.75     68
+           ns_E3  40     0  2.12    100

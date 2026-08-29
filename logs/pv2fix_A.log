@@ -1,0 +1,4 @@
+PV2FIX confirm A: field=[holdcombo,spray,imstronger] fresh seeds
+         cand   n  win% meanRank  elim%
+      pv2base  40    35     1.65     62
+       pv2fix  40    38     1.65     62

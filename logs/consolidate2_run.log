@@ -1,0 +1,28 @@
+[06-17 10:13:32] === CONSOLIDATION held-out validation (seeds 22000s, 120 games/cell) ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=73 B=47 draw=0  (A winrate 60.8% over 120 games, 189s)
+[06-17 10:16:40]   HOLD ref      vs base   : 60.8%  (73-47-0)  [189s]
+[1v1] A=61 B=59 draw=0  (A winrate 50.8% over 120 games, 219s)
+[06-17 10:20:19]   HOLD ref      vs expand : 50.8%  (61-59-0)  [219s]
+[1v1] A=76 B=44 draw=0  (A winrate 63.3% over 120 games, 188s)
+[06-17 10:23:27]   HOLD+cons.60  vs base   : 63.3%  (76-44-0)  [188s]
+[1v1] A=63 B=57 draw=0  (A winrate 52.5% over 120 games, 216s)
+[06-17 10:27:03]   HOLD+cons.60  vs expand : 52.5%  (63-57-0)  [216s]
+[1v1] A=76 B=44 draw=0  (A winrate 63.3% over 120 games, 190s)
+[06-17 10:30:13]   HOLD+cons.70  vs base   : 63.3%  (76-44-0)  [190s]
+[1v1] A=67 B=53 draw=0  (A winrate 55.8% over 120 games, 226s)
+[06-17 10:33:59]   HOLD+cons.70  vs expand : 55.8%  (67-53-0)  [226s]
+[1v1] A=67 B=53 draw=0  (A winrate 55.8% over 120 games, 193s)
+[06-17 10:37:13]   HOLD+cons.75  vs base   : 55.8%  (67-53-0)  [193s]
+[1v1] A=60 B=60 draw=0  (A winrate 50.0% over 120 games, 218s)
+[06-17 10:40:50]   HOLD+cons.75  vs expand : 50.0%  (60-60-0)  [218s]
+[1v1] A=56 B=52 draw=12  (A winrate 46.7% over 120 games, 279s)
+[06-17 10:45:29]   HOLD+cons0.60 vs HOLDcombo (h2h): 46.7%  (56-52-12) -- accept if >53%
+[1v1] A=54 B=54 draw=12  (A winrate 45.0% over 120 games, 305s)
+[06-17 10:50:35]   HOLD+cons0.70 vs HOLDcombo (h2h): 45.0%  (54-54-12) -- accept if >53%
+[1v1] A=49 B=59 draw=12  (A winrate 40.8% over 120 games, 307s)
+[06-17 10:55:42]   HOLD+cons0.75 vs HOLDcombo (h2h): 40.8%  (49-59-12) -- accept if >53%
+[06-17 10:55:42] === CONSOLIDATION held-out validation DONE ===
+DONE

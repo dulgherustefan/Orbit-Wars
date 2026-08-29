@@ -1,0 +1,10 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[06-17 08:59:12] === FINAL VALIDATION: HOLDcombo definitive strength ===
+[1v1] A=103 B=93 draw=4  (A winrate 51.5% over 200 games, 336s)
+[06-17 09:04:48] HOLDcombo vs base: 51.5%  (103-93-4) over 200 fresh games
+[HOLDcombo vs 1224] ours=60 opp=0 draw=0  (ours 100% over 60 games, 144s)
+[06-17 09:07:12] HOLDcombo vs 1224(public): 100%  (60-0-0)
+[06-17 09:07:12] === FINAL VALIDATION DONE ===
+DONE

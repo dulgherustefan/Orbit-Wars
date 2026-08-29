@@ -1,0 +1,6 @@
+FINAL 4p validation (12 seeds x4 seats x3 fields = 144 games/cand)
+            cand | A:win/rank/elim | B:win/rank/elim | C:win/rank/elim
+        ns_prey0 | 25/1.77/67 | 38/1.65/60 | 42/1.58/58 | AVG win 35 rank 1.67
+       ns_prey05 | 25/1.77/67 | 38/1.65/60 | 42/1.58/58 | AVG win 35 rank 1.67
+        ns_prey1 | 25/1.77/67 | 38/1.65/60 | 42/1.58/58 | AVG win 35 rank 1.67
+        ns_prey2 | 25/1.77/67 | 38/1.65/60 | 42/1.58/58 | AVG win 35 rank 1.67

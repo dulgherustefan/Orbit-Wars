@@ -1,0 +1,31 @@
+[06-17 12:18:37] === 4p CONFIG improvement (vs base-4p + expand-4p, 100 games/cell, blk-30k) ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[4p] A=48 B=52 draw=0  (A winrate 48.0% over 100 games, 294s)
+[06-17 12:23:30]   CFG4 ref             vs base   : 48.0%  (48-52-0)  [294s]
+[4p] A=45 B=55 draw=0  (A winrate 45.0% over 100 games, 296s)
+[06-17 12:28:26]   CFG4 ref             vs expand : 45.0%  (45-55-0)  [296s]
+[06-17 12:28:26]   --> CFG4 ref            : base=48%  expand=45%
+[4p] A=68 B=30 draw=2  (A winrate 68.0% over 100 games, 345s)
+[06-17 12:34:11]   HOLD-in-4p           vs base   : 68.0%  (68-30-2)  [345s]
+[4p] A=70 B=28 draw=2  (A winrate 70.0% over 100 games, 396s)
+[06-17 12:40:47]   HOLD-in-4p           vs expand : 70.0%  (70-28-2)  [396s]
+[06-17 12:40:47]   --> HOLD-in-4p          : base=68%  expand=70%
+[4p] A=52 B=48 draw=0  (A winrate 52.0% over 100 games, 295s)
+[06-17 12:45:42]   CFG4+deft6+b3        vs base   : 52.0%  (52-48-0)  [295s]
+[4p] A=48 B=52 draw=0  (A winrate 48.0% over 100 games, 318s)
+[06-17 12:51:00]   CFG4+deft6+b3        vs expand : 48.0%  (48-52-0)  [318s]
+[06-17 12:51:00]   --> CFG4+deft6+b3       : base=52%  expand=48%
+[4p] A=44 B=56 draw=0  (A winrate 44.0% over 100 games, 287s)
+[06-17 12:55:47]   CFG4+deft4+h15       vs base   : 44.0%  (44-56-0)  [287s]
+[4p] A=53 B=47 draw=0  (A winrate 53.0% over 100 games, 340s)
+[06-17 13:01:27]   CFG4+deft4+h15       vs expand : 53.0%  (53-47-0)  [340s]
+[06-17 13:01:27]   --> CFG4+deft4+h15      : base=44%  expand=53%
+[4p] A=56 B=44 draw=0  (A winrate 56.0% over 100 games, 292s)
+[06-17 13:06:19]   CFG4+deft6+h15+b3    vs base   : 56.0%  (56-44-0)  [292s]
+[4p] A=58 B=42 draw=0  (A winrate 58.0% over 100 games, 312s)
+[06-17 13:11:30]   CFG4+deft6+h15+b3    vs expand : 58.0%  (58-42-0)  [312s]
+[06-17 13:11:30]   --> CFG4+deft6+h15+b3   : base=56%  expand=58%
+[06-17 13:11:30] === 4p CONFIG improvement DONE ===
+DONE

@@ -8,6 +8,7 @@ reachability gate, the device-stable greedy selector, the hold-reserve cap
 
 from __future__ import annotations
 
+import os
 import torch
 from torch import Tensor
 
@@ -232,12 +233,21 @@ def capture_floor(
     return torch.where(mine_at_k, torch.ones_like(cap), cap)
 
 
+# Search hook: planet INDICES the planner must NOT attack this call (set by the
+# value-search to force genuinely different target choices). Empty = normal behaviour.
+_FORBID_IDX: tuple = ()
+
+
 def attack_target_mask(obs, obs_tensors: dict) -> Tensor:
     """Enemy ∪ neutral, alive, non-comet. ``[P]`` bool."""
     mask = (obs.is_enemy | obs.is_neutral) & obs.alive
     comet = is_comet_planet(obs_tensors, obs.P, obs.device)
     if comet is not None:
         mask = mask & ~comet
+    if _FORBID_IDX:
+        for _i in _FORBID_IDX:
+            if 0 <= int(_i) < obs.P:
+                mask[int(_i)] = False
     return mask
 
 
@@ -282,7 +292,35 @@ def build_target_shortlist(
 
     attack_mask = attack_target_mask(obs, obs_tensors)
     proximity = min_distance_to_targets(cache, source_mask, attack_mask, max_k=K_eta)
-    attack_pref = torch.where(attack_mask, -proximity, torch.full_like(proximity, float("-inf")))
+    # Value-weighted shortlist (adopted from the public 1224 bot): rank candidate
+    # targets by production value, not proximity alone, so a high-production planet
+    # just past the nearest-N is still considered. value = tvw*prod − proximity.
+    # tvw=0 → pure proximity (base behaviour). The economic-snowball logic: a
+    # prod-5 planet is worth ~5x a prod-1 one and worth reaching slightly farther.
+    tvw = float(getattr(config, "target_value_weight", 0.0))
+    if tvw > 0.0:
+        rank = tvw * prod.to(proximity.dtype) - proximity
+    else:
+        rank = -proximity
+    # Indirect (positional) wealth, mined from the public 1224 bot: a target is worth
+    # more if it sits near other high-production planets (esp. neutral/enemy ones we
+    # could capture next) — capturing it unlocks the map. iw[i] = Σ_j prod[j]/(d_ij+12)
+    # weighted by owner; added to rank. iww=0 → base behaviour.
+    iww = float(getattr(config, "indirect_wealth_weight", 0.0))
+    if iww > 0.0:
+        x = obs.x.to(proximity.dtype); y = obs.y.to(proximity.dtype)
+        dx = x.unsqueeze(0) - x.unsqueeze(1)
+        dy = y.unsqueeze(0) - y.unsqueeze(1)
+        d = torch.sqrt(dx * dx + dy * dy)                       # [P_self, P_other]
+        factor = prod.to(proximity.dtype).unsqueeze(0) / (d + 12.0)
+        valid = d >= 1.0
+        fr = (obs.owned.unsqueeze(0) & valid).to(factor.dtype)
+        ne = (obs.is_neutral.unsqueeze(0) & valid).to(factor.dtype)
+        en = (obs.is_enemy.unsqueeze(0) & valid).to(factor.dtype)
+        iw = ((factor * fr).sum(1) * 0.35 + (factor * ne).sum(1) * 0.9
+              + (factor * en).sum(1) * 1.25)
+        rank = rank + iww * iw
+    attack_pref = torch.where(attack_mask, rank, torch.full_like(proximity, float("-inf")))
     atk_idx, atk_exists = _candidate_indices(attack_pref, attack_mask, n_attack)
 
     if R > 0:
@@ -363,15 +401,29 @@ def reachable_mask(
 def _greedy_select(
     *, P, W, device, dtype, score, cand_src, cand_send, cand_angle, cand_eta,
     cand_active, cand_tgt_slot, cand_tgt_short, cand_is_def, source_budget,
-    target_exists, roi_threshold,
+    target_exists, roi_threshold, cand_is_neutral=None, neutral_roi_threshold=None,
 ) -> LaunchEntries:
     """Masking-only greedy over [C, L] candidates: pick the best wave each iter,
     one per target, source-budget aware across all L contributors. Enforces the
-    role mutex: a reinforced planet can't also be a source, and vice-versa."""
+    role mutex: a reinforced planet can't also be a source, and vice-versa.
+
+    ``neutral_roi_threshold`` (if set) is a separate, typically lower bar for
+    *neutral* targets: capturing a neutral is pure upside/denial, so the 1.25 trade
+    gate is the wrong test for it. Still budget- and wave-capped, so unlike a raw
+    mop-up this cannot strip the whole economy onto far scraps."""
     C, L = int(cand_src.shape[0]), int(cand_src.shape[1])
     target_taken = ~target_exists.clone()                                        # [T]
     defended = torch.zeros(P, dtype=torch.bool, device=device)                   # reinforced this turn
     used_src = torch.zeros(P, dtype=torch.bool, device=device)                   # contributed this turn
+    # Per-candidate ROI bar: neutrals may use a lower threshold.
+    if cand_is_neutral is not None and neutral_roi_threshold is not None:
+        thr = torch.where(
+            cand_is_neutral,
+            torch.full((C,), float(neutral_roi_threshold), dtype=score.dtype, device=device),
+            torch.full((C,), float(roi_threshold), dtype=score.dtype, device=device),
+        )
+    else:
+        thr = torch.full((C,), float(roi_threshold), dtype=score.dtype, device=device)
 
     w_src = torch.zeros(W, L, dtype=torch.long, device=device)
     w_send = torch.zeros(W, L, dtype=dtype, device=device)
@@ -388,11 +440,12 @@ def _greedy_select(
         # planet we're reinforcing this turn.
         tgt_used_as_src = used_src[cand_tgt_slot]                               # [C]
         contrib_defended = (defended[cand_src] & cand_active).any(dim=-1)       # [C]
-        mask = torch.isfinite(score) & ~taken_cand & can_fund & ~tgt_used_as_src & ~contrib_defended
+        mask = (torch.isfinite(score) & ~taken_cand & can_fund & ~tgt_used_as_src
+                & ~contrib_defended & (score > thr))
         masked = torch.where(mask, score, torch.full_like(score, float("-inf")))
         best_c = _stable_argmax(masked)                                         # scalar, device-stable
         best_score = masked[best_c]
-        fired = bool(torch.isfinite(best_score) & (best_score > roi_threshold))
+        fired = bool(torch.isfinite(best_score))
         if not fired:
             break
 
@@ -539,6 +592,202 @@ def _plan_regroup(
         eta=torch.where(best_valid, best_eta, torch.ones_like(best_eta)),
         valid=best_valid,
     )
+
+
+def _plan_consolidate(
+    *, movement, obs, obs_tensors, garrison_status, leftover, original_ships,
+    prod, config, H,
+) -> LaunchEntries:
+    """Rally spare ships onto the strongest owned planet (the "deathball").
+
+    The cascade-to-zero loss mode: when matched/losing, the do-nothing garrison
+    projection predicts our pressured planets fall, so ``_plan_regroup``'s
+    ``still_mine`` destination gate refuses to reinforce them and leftover ships sit
+    idle while planets are picked off one by one. This pass deliberately DROPS that
+    gate (and the pressure-gap gate): it picks our highest-value owned planet as a
+    single core and sends every other planet's spare ships there. Our incoming
+    reinforcement is exactly what the do-nothing projection cannot see — massing on
+    one anchor is what survives a concentrator's bank.
+
+    Sources are capped by ``safe_drain`` (doomed peripheries already drain fully —
+    nothing to protect), so this never strips a still-defensible planet below its
+    own floor. Caller gates the trigger on the strength ratio.
+    """
+    P = obs.P
+    device = obs.device
+    dtype = original_ships.dtype
+    pid = int(obs.player_id)
+    min_send = float(config.min_ships_to_launch)
+
+    owned = obs.owned & obs.alive
+    if int(owned.sum().item()) < 2:
+        return _empty_entries(device, dtype)   # need a core + ≥1 source
+
+    # --- core = strongest economic anchor: highest production, ties → most ships ---
+    comet = is_comet_planet(obs_tensors, P, device)
+    core_mask = owned & ~comet if comet is not None else owned
+    if not bool(core_mask.any()):
+        return _empty_entries(device, dtype)
+    prod_v = prod.to(device=device, dtype=dtype)
+    core_rank = torch.where(
+        core_mask, prod_v + 1e-3 * obs.ships.to(dtype),
+        torch.full_like(prod_v, float("-inf")),
+    )
+    core = int(torch.argmax(core_rank).item())
+
+    # --- sources = every OTHER owned planet with spare ships beyond its floor ---
+    src_mask = owned & (leftover >= min_send)
+    src_mask[core] = False
+    if not bool(src_mask.any()):
+        return _empty_entries(device, dtype)
+    S_cap = max(1, min(int(config.max_regroup_sources_per_lane), P))
+    src_idx, src_exists = _candidate_indices(leftover, src_mask, S_cap)
+    S = int(src_idx.shape[0])
+    leftover_s = leftover[src_idx.clamp(0, P - 1)]
+    orig_s = original_ships[src_idx.clamp(0, P - 1)]
+    H_eff = torch.full((), float(H), dtype=dtype, device=device)
+    drain_s = safe_drain(
+        garrison_status, source_idx=src_idx, source_ships=orig_s,
+        H_eff=H_eff, player_id=pid,
+    )
+    committed_s = (orig_s - leftover_s).clamp(min=0.0)
+    send_cap = torch.minimum(leftover_s, (drain_s - committed_s).clamp(min=0.0)).floor()
+    can_send = src_exists & (send_cap >= min_send)
+    if not bool(can_send.any()):
+        return _empty_entries(device, dtype)
+
+    dst_idx = torch.full((1,), core, dtype=torch.long, device=device)            # T=1
+    T = 1
+    active = reachable_mask(
+        movement, source_idx=src_idx, target_idx=dst_idx,
+        fleet_sizes=send_cap.view(S, 1, 1).expand(S, T, 1),
+        eta_cap=torch.full((T,), float(config.max_regroup_time), device=device),
+    ).squeeze(-1)                                                                # [S, 1]
+    aim = intercept_angle(
+        movement, src_idx.unsqueeze(1), dst_idx.unsqueeze(0),
+        send_cap.unsqueeze(1), active=active,
+    )
+    angle = aim["angle"]; eta = aim["eta"]; viable = aim["viable"]               # [S, 1]
+    # DELIBERATELY no still_mine gate and no pressure-gap gate — that's the fix.
+    valid = (viable & (eta <= float(config.max_regroup_time)) & can_send.view(S, 1))
+    best_valid = valid.squeeze(-1)                                              # [S]
+    return LaunchEntries(
+        source_slots=src_idx,
+        target_slots=dst_idx.expand(S),
+        ships=torch.where(best_valid, send_cap, torch.zeros_like(send_cap)),
+        angle=torch.where(best_valid, angle.squeeze(-1), torch.zeros_like(send_cap)),
+        eta=torch.where(best_valid, eta.squeeze(-1), torch.ones_like(send_cap)),
+        valid=best_valid,
+    )
+
+
+def _plan_neutral_mopup(
+    *, movement, obs, obs_tensors, garrison_status, cache, leftover, original_ships,
+    prod, config, H, K_eta,
+) -> tuple[LaunchEntries, Tensor]:
+    """Spend spare ships capturing nearby uncaptured neutral planets (board saturation).
+
+    Replay analysis: we abandon ~9-11 neutrals at game end (incl. prod-3/4/5) while
+    top-10 saturate the board. After the main attack plan + regroup, every owned
+    planet with spare ships (``leftover`` beyond its ``safe_drain`` defensive
+    commitment) launches at its highest-value reachable uncaptured neutral, sending
+    the full spare (lands as new garrison — never wasted, never strips defense).
+    Mirrors ``_plan_regroup``'s fixed-size, one-target-per-source structure.
+    Returns ``(entries, leftover_after)`` so a following regroup can't reuse the ships.
+    """
+    P = obs.P
+    device = obs.device
+    dtype = original_ships.dtype
+    pid = int(obs.player_id)
+    min_send = float(config.min_ships_to_launch)
+
+    src_mask = obs.owned & obs.alive & (leftover >= min_send)
+    neutral_mask = obs.is_neutral & obs.alive
+    comet = is_comet_planet(obs_tensors, P, device)
+    if comet is not None:
+        neutral_mask = neutral_mask & ~comet
+    if not (bool(src_mask.any()) and bool(neutral_mask.any())):
+        return _empty_entries(device, dtype), leftover
+
+    S_cap = max(1, min(int(config.max_sources_per_lane), P))
+    src_idx, src_exists = _candidate_indices(leftover, src_mask, S_cap)           # rank by spare
+    S = int(src_idx.shape[0])
+    leftover_s = leftover[src_idx.clamp(0, P - 1)]
+    orig_s = original_ships[src_idx.clamp(0, P - 1)]
+    H_eff = torch.full((), float(H), dtype=dtype, device=device)
+    drain_s = safe_drain(
+        garrison_status, source_idx=src_idx, source_ships=orig_s, H_eff=H_eff, player_id=pid,
+    )
+    committed_s = (orig_s - leftover_s).clamp(min=0.0)
+    spare_cap = torch.minimum(leftover_s, (drain_s - committed_s).clamp(min=0.0)).floor()  # [S]
+    can_send = src_exists & (spare_cap >= min_send)
+    if not bool(can_send.any()):
+        return _empty_entries(device, dtype), leftover
+
+    # Candidate neutral targets ranked by value (high prod, near preferred).
+    proximity = min_distance_to_targets(cache, src_mask, neutral_mask, max_k=K_eta)
+    tvw = float(getattr(config, "target_value_weight", 0.0)) or 1.0
+    rank = torch.where(
+        neutral_mask, tvw * prod.to(proximity.dtype) - proximity,
+        torch.full_like(proximity, float("-inf")),
+    )
+    T_cap = max(1, min(int(config.max_offensive_targets), P))
+    tgt_idx, tgt_exists = _candidate_indices(rank, neutral_mask, T_cap)
+    T = int(tgt_idx.shape[0])
+
+    eta_cap = torch.full((T,), float(K_eta), dtype=dtype, device=device)
+    active = reachable_mask(
+        movement, source_idx=src_idx, target_idx=tgt_idx,
+        fleet_sizes=spare_cap.view(S, 1, 1).expand(S, T, 1), eta_cap=eta_cap,
+    ).squeeze(-1)                                                                  # [S, T]
+    aim = intercept_angle(
+        movement, src_idx.unsqueeze(1), tgt_idx.unsqueeze(0), spare_cap.unsqueeze(1), active=active,
+    )
+    angle = aim["angle"]; eta = aim["eta"]
+    viable = aim["viable"] & (eta <= eta_cap.view(1, T))
+
+    # Spare must clear the neutral's defenders at arrival to actually capture it.
+    floor = capture_floor(
+        garrison_status, target_idx=tgt_idx, k_max=K_eta, capture_overhead=1.0, player_id=pid,
+    )                                                                              # [T, K]
+    K = int(floor.shape[-1])
+    if K > 0:
+        k_arr = (eta.clamp(min=1.0, max=float(K)).ceil().long() - 1).clamp(0, K - 1)  # [S, T]
+        f_arr = floor.unsqueeze(0).expand(S, T, K).gather(-1, k_arr.unsqueeze(-1)).squeeze(-1)
+    else:
+        f_arr = torch.ones(S, T, dtype=dtype, device=device)
+
+    src_neq = src_idx.view(S, 1) != tgt_idx.view(1, T)
+    valid = (
+        viable & src_neq & (spare_cap.view(S, 1) >= f_arr)
+        & (spare_cap.view(S, 1) >= min_send) & can_send.view(S, 1) & tgt_exists.view(1, T)
+    )
+    # Per source: highest-value reachable neutral, tie → soonest arrival.
+    tgt_val = (tvw * prod[tgt_idx.clamp(0, P - 1)].to(dtype)).view(1, T).expand(S, T)
+    sc = torch.where(valid, tgt_val - eta, torch.full_like(eta, float("-inf")))
+    best_t = _stable_argmax(sc)                                                    # [S]
+    best_score = sc.gather(-1, best_t.unsqueeze(-1)).squeeze(-1)
+    best_valid = torch.isfinite(best_score)
+    s_ar = torch.arange(S, device=device)
+    best_tgt = tgt_idx[best_t]
+    best_angle = angle[s_ar, best_t]
+    best_eta = eta[s_ar, best_t]
+    send = torch.where(best_valid, spare_cap, torch.zeros_like(spare_cap))
+
+    # Debit the sent ships from leftover so a following regroup can't reuse them.
+    leftover_after = leftover.clone()
+    leftover_after = leftover_after.scatter_add(0, src_idx.clamp(0, P - 1), -send)
+    leftover_after = leftover_after.clamp(min=0.0)
+
+    entries = LaunchEntries(
+        source_slots=src_idx,
+        target_slots=best_tgt,
+        ships=send,
+        angle=torch.where(best_valid, best_angle, torch.zeros_like(best_angle)),
+        eta=torch.where(best_valid, best_eta, torch.ones_like(best_eta)),
+        valid=best_valid,
+    )
+    return entries, leftover_after
 
 
 def _empty_entries(device: torch.device, dtype: torch.dtype) -> LaunchEntries:

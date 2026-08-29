@@ -1,0 +1,7 @@
+[06-17 22:11:40] === SPREADER test: is HOLDcombo too defensive for the ladder? ===
+[06-17 22:12:20]   peak planets self-play: SPREADER=13.2  HOLD=13.8  (top-10 reach ~24)
+[06-17 22:15:04]   HOLD    : SPREADER=48%  base=46%  expand=42%
+[06-17 22:17:40]   LESSDEF : SPREADER=58%  base=50%  expand=52%
+[06-17 22:20:48]   SPREADY : SPREADER=57%  base=51%  expand=45%
+[06-17 22:20:48]   (if LESSDEF/SPREADY beat SPREADER more than HOLD does -> HOLD is self-play-overfit)
+[06-17 22:20:48] === SPREADER test DONE ===

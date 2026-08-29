@@ -1,0 +1,14 @@
+         bot     ELO | pub_prod pub_imst intruder    spray holdcomb | AGG
+   pv2_4pfix    1214 |       42       75       42       58       50 | 53.3
+  prodv2_tvw    1190 |       42       75       42       58       50 | 53.3
+       mid25    1136 |       42       83       42       42       42 | 50.0
+    holdgate    1133 |       42       67       42       42       50 | 48.3
+    pv2_best    1118 |       33       42       33       42       33 | 36.7
+      aggro2    1116 |       75       58       75       75       58 | 68.3
+
+Spearman(AGG winrate vs diverse pool, ladder ELO) = +0.09  (n=6)
+  vs   pub_producerv2: Spearman=-0.43
+  vs   pub_imstronger: Spearman=+0.71
+  vs    intruder_1205: Spearman=-0.43
+  vs            spray: Spearman=-0.14
+  vs        holdcombo: Spearman=-0.26

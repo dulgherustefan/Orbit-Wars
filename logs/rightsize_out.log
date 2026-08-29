@@ -1,0 +1,36 @@
+[06-17 15:00:13] === RIGHT-SIZING on HOLDcombo (controlled vs HOLD-ref, 2 blocks, 100 games/cell) ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=53 B=47 draw=0  (A winrate 53.0% over 100 games, 213s)
+[06-17 15:03:46]   [blk-34k] HOLD ref    vs base   : 53.0%  (53-47-0)
+[1v1] A=52 B=48 draw=0  (A winrate 52.0% over 100 games, 222s)
+[06-17 15:07:28]   [blk-34k] HOLD ref    vs expand : 52.0%  (52-48-0)
+[06-17 15:07:28]   --> [blk-34k] HOLD ref   : base=53%  expand=52%
+[1v1] A=49 B=51 draw=0  (A winrate 49.0% over 100 games, 241s)
+[06-17 15:11:28]   [blk-34k] HOLD+rs.m3  vs base   : 49.0%  (49-51-0)
+[1v1] A=48 B=52 draw=0  (A winrate 48.0% over 100 games, 244s)
+[06-17 15:15:32]   [blk-34k] HOLD+rs.m3  vs expand : 48.0%  (48-52-0)
+[06-17 15:15:32]   --> [blk-34k] HOLD+rs.m3 : base=49%  expand=48%
+[1v1] A=53 B=47 draw=0  (A winrate 53.0% over 100 games, 239s)
+[06-17 15:19:31]   [blk-34k] HOLD+rs.m6  vs base   : 53.0%  (53-47-0)
+[1v1] A=50 B=50 draw=0  (A winrate 50.0% over 100 games, 239s)
+[06-17 15:23:30]   [blk-34k] HOLD+rs.m6  vs expand : 50.0%  (50-50-0)
+[06-17 15:23:30]   --> [blk-34k] HOLD+rs.m6 : base=53%  expand=50%
+[1v1] A=43 B=57 draw=0  (A winrate 43.0% over 100 games, 204s)
+[06-17 15:26:54]   [blk-35k] HOLD ref    vs base   : 43.0%  (43-57-0)
+[1v1] A=42 B=58 draw=0  (A winrate 42.0% over 100 games, 238s)
+[06-17 15:30:52]   [blk-35k] HOLD ref    vs expand : 42.0%  (42-58-0)
+[06-17 15:30:52]   --> [blk-35k] HOLD ref   : base=43%  expand=42%
+[1v1] A=43 B=57 draw=0  (A winrate 43.0% over 100 games, 226s)
+[06-17 15:34:38]   [blk-35k] HOLD+rs.m3  vs base   : 43.0%  (43-57-0)
+[1v1] A=43 B=57 draw=0  (A winrate 43.0% over 100 games, 264s)
+[06-17 15:39:02]   [blk-35k] HOLD+rs.m3  vs expand : 43.0%  (43-57-0)
+[06-17 15:39:02]   --> [blk-35k] HOLD+rs.m3 : base=43%  expand=43%
+[1v1] A=43 B=57 draw=0  (A winrate 43.0% over 100 games, 229s)
+[06-17 15:42:51]   [blk-35k] HOLD+rs.m6  vs base   : 43.0%  (43-57-0)
+[1v1] A=44 B=56 draw=0  (A winrate 44.0% over 100 games, 264s)
+[06-17 15:47:15]   [blk-35k] HOLD+rs.m6  vs expand : 44.0%  (44-56-0)
+[06-17 15:47:15]   --> [blk-35k] HOLD+rs.m6 : base=43%  expand=44%
+[06-17 15:47:15] === RIGHT-SIZING DONE ===
+DONE

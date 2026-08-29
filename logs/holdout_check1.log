@@ -1,0 +1,8 @@
+[06-17 02:11:36] HOLDOUT best params: {'tvw': 14.50508559639281, 'def_t': 7, 'beta': 4.39020908680806, 'roi': 1.3253965697303731, 'minL': 7, 'off_t': 14, 'src': 8, 'waves': 6, 'horizon': 21, 'eta_scale': 10.320620857683553}
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[1v1] A=36 B=64 draw=0  (A winrate 36.0% over 100 games, 168s)
+[1v1] A=35 B=65 draw=0  (A winrate 35.0% over 100 games, 181s)
+[06-17 02:17:25] HOLDOUT best vs BASE = 36.0% | vs HOLDcombo = 35.0%  (100 games each)
+[06-17 02:17:25]   -> ACCEPT only if it CLEARLY beats HOLDcombo (>55%) AND base (>58%) on held-out.

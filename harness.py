@@ -25,9 +25,10 @@ def make_agent(cfg_1v1=None, cfg_4p=None):
             mem.cached_player_count = None
         if mem.cached_player_count is None:
             mem.cached_player_count = M.largest_initial_player_count(obs_t)
-        base = cfg_4p if int(mem.cached_player_count) >= 4 else cfg_1v1
-        step = int(obs_t["step"].reshape(-1)[0].item())
-        config = M._apply_phase_config(base, step)
+        # intruder base: run_turn applies _adjust_config internally; the
+        # terminal-phase tweak is folded into _adjust_config, so pass the base
+        # config straight through (no _apply_phase_config in this lineage).
+        config = cfg_4p if int(mem.cached_player_count) >= 4 else cfg_1v1
         with torch.no_grad():
             row = M.run_turn(obs_t, config=config,
                              player_count=int(mem.cached_player_count), memory=mem)

@@ -1,0 +1,19 @@
+[06-17 15:35:03] === 4p CONFIRM: COMBO/deft6 head-to-head vs CONFIG_4P + vs base, 2 fresh blocks ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[4p] A=59 B=41 draw=0  (A winrate 59.0% over 100 games, 373s)
+[4p] A=56 B=44 draw=0  (A winrate 56.0% over 100 games, 341s)
+[06-17 15:46:58]   [blk-32k] COMBO      : vs CONFIG_4P(h2h)=59.0% (59-41-0)  vs base=56.0% (56-44-0)
+[4p] A=35 B=33 draw=32  (A winrate 35.0% over 100 games, 775s)
+[4p] A=43 B=57 draw=0  (A winrate 43.0% over 100 games, 333s)
+[06-17 16:05:26]   [blk-32k] deft6-only : vs CONFIG_4P(h2h)=35.0% (35-33-32)  vs base=43.0% (43-57-0)
+[4p] A=55 B=41 draw=4  (A winrate 55.0% over 100 games, 345s)
+[4p] A=52 B=48 draw=0  (A winrate 52.0% over 100 games, 314s)
+[06-17 16:16:25]   [blk-33k] COMBO      : vs CONFIG_4P(h2h)=55.0% (55-41-4)  vs base=52.0% (52-48-0)
+[4p] A=22 B=30 draw=48  (A winrate 22.0% over 100 games, 898s)
+[4p] A=46 B=54 draw=0  (A winrate 46.0% over 100 games, 346s)
+[06-17 16:37:08]   [blk-33k] deft6-only : vs CONFIG_4P(h2h)=22.0% (22-30-48)  vs base=46.0% (46-54-0)
+[06-17 16:37:08]   (accept the change only if it beats CONFIG_4P h2h >53% on BOTH blocks AND vs base >50%)
+[06-17 16:37:08] === 4p CONFIRM DONE ===
+DONE

@@ -1,0 +1,8 @@
+         cand   n  win% meanRank  elim%
+    s2_base4p  40    32     1.88     65
+     s2_combo  40    28     1.85     72
+    s2_combo8  40    28     1.85     72
+     s2_cdisc  40    20     1.88     68
+ s2_cdisc8h16  40    38     1.68     58
+
+(baseline win%=25, rank=2.5; LOWER rank & elim% better)

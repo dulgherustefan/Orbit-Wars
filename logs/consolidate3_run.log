@@ -1,0 +1,20 @@
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[06-17 10:57:08] === CONSOLIDATION block-3 high-power confirm (seeds 23000s, 200 games/cell) ===
+[1v1] A=131 B=69 draw=0  (A winrate 65.5% over 200 games, 359s)
+[06-17 11:03:07]   HOLD ref      vs base       : 65.5%  (131-69-0)  [359s]
+[1v1] A=119 B=81 draw=0  (A winrate 59.5% over 200 games, 405s)
+[06-17 11:09:52]   HOLD ref      vs expand     : 59.5%  (119-81-0)  [405s]
+[1v1] A=128 B=72 draw=0  (A winrate 64.0% over 200 games, 339s)
+[06-17 11:15:31]   HOLD ref      vs concentrate: 64.0%  (128-72-0)  [339s]
+[1v1] A=131 B=69 draw=0  (A winrate 65.5% over 200 games, 337s)
+[06-17 11:21:08]   HOLD+cons.70  vs base       : 65.5%  (131-69-0)  [337s]
+[1v1] A=114 B=86 draw=0  (A winrate 57.0% over 200 games, 392s)
+[06-17 11:27:40]   HOLD+cons.70  vs expand     : 57.0%  (114-86-0)  [392s]
+[1v1] A=132 B=68 draw=0  (A winrate 66.0% over 200 games, 326s)
+[06-17 11:33:05]   HOLD+cons.70  vs concentrate: 66.0%  (132-68-0)  [326s]
+[cons.70 vs 1224] ours=80 opp=0 draw=0  (ours 100% over 80 games, 198s)
+[06-17 11:36:23]   HOLD+cons.70 vs 1224(public): 100%  (80-0-0)
+[06-17 11:36:23] === CONSOLIDATION block-3 confirm DONE ===
+DONE

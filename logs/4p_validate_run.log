@@ -1,0 +1,25 @@
+[06-17 14:43:52] === 4p FIX validation: timing gate + 2nd-block full-pool re-validation ===
+Loading environment cabt failed: dlopen(/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so, 0x0006): tried: '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/kaggle_environments/envs/cabt/cg/libcg.so' (slice is not valid mach-o file)
+Loading environment werewolf failed: No module named 'pydantic'
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+[06-17 14:44:02]   TIMING HOLD-in-4p: max=36ms  mean=4ms per turn  (limit 1000ms) OK
+[4p] A=46 B=50 draw=4  (A winrate 46.0% over 100 games, 354s)
+[06-17 14:49:56]   HOLD-in-4p           vs base       : 46.0%  (46-50-4)
+[4p] A=46 B=50 draw=4  (A winrate 46.0% over 100 games, 405s)
+[06-17 14:56:41]   HOLD-in-4p           vs expand     : 46.0%  (46-50-4)
+[4p] A=46 B=50 draw=4  (A winrate 46.0% over 100 games, 385s)
+[06-17 15:03:06]   HOLD-in-4p           vs aggressive : 46.0%  (46-50-4)
+[4p] A=51 B=49 draw=0  (A winrate 51.0% over 100 games, 462s)
+[06-17 15:10:48]   HOLD-in-4p           vs concentrate: 51.0%  (51-49-0)
+[06-17 15:10:48]   --> HOLD-in-4p          : base=46%  expand=46%  aggressive=46%  concentrate=51%
+[4p] A=58 B=40 draw=2  (A winrate 58.0% over 100 games, 333s)
+[06-17 15:16:22]   COMBO(deft6+h15+b3)  vs base       : 58.0%  (58-40-2)
+[4p] A=53 B=45 draw=2  (A winrate 53.0% over 100 games, 366s)
+[06-17 15:22:27]   COMBO(deft6+h15+b3)  vs expand     : 53.0%  (53-45-2)
+[4p] A=58 B=40 draw=2  (A winrate 58.0% over 100 games, 333s)
+[06-17 15:28:00]   COMBO(deft6+h15+b3)  vs aggressive : 58.0%  (58-40-2)
+[4p] A=57 B=43 draw=0  (A winrate 57.0% over 100 games, 355s)
+[06-17 15:33:55]   COMBO(deft6+h15+b3)  vs concentrate: 57.0%  (57-43-0)
+[06-17 15:33:55]   --> COMBO(deft6+h15+b3) : base=58%  expand=53%  aggressive=58%  concentrate=57%
+[06-17 15:33:55] === 4p FIX validation DONE ===
+DONE

@@ -1,0 +1,8 @@
+[06-18 00:23:02] === EARLY-EXPANSION fix (winrate + peak planets), blk-20/21k ===
+[06-18 00:29:48]   MID25(ref) : base=53%  expand=46%  HOLD=54%  peak@base=15.8
+[06-18 00:36:15]   EE30       : base=51%  expand=47%  HOLD=54%  peak@base=15.8
+[06-18 00:42:56]   EE60       : base=52%  expand=47%  HOLD=54%  peak@base=16.0
+[06-18 00:49:57]   EE60A      : base=52%  expand=46%  HOLD=54%  peak@base=14.2
+[06-18 00:56:36]   EE100A     : base=50%  expand=46%  HOLD=55%  peak@base=14.6
+[06-18 00:56:36]   (winner: lifts peak planets AND wins base+expand without HOLD-h2h regression)
+[06-18 00:56:36] === EARLY-EXPANSION DONE ===
